@@ -1,0 +1,4 @@
+* -text
+*.pak binary
+*.uplugin binary
+*.0* binary

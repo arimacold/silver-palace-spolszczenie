@@ -1,0 +1,9 @@
+{
+    "FileVersion": 3,
+    "Version": 1,
+    "VersionName": "1.0",
+    "FriendlyName": "Silver Palace PL",
+    "Description": "Nieoficjalne polskie teksty (fan translation)",
+    "EnabledByDefault": true,
+    "CanContainContent": true
+}

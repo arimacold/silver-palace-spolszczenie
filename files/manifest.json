@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "version": "0.0.2b",
+  "game_build": "1.0.1.16",
+  "builds": [
+    "1.0.1.16"
+  ],
+  "texts": "1.0.1.14",
+  "slot": "en",
+  "notes": "",
+  "files": {
+    "Mods/SpLocalContent/Content/Paks/WindowsClient/SilverPalacePL_99_P.pak": {
+      "source": "full/SilverPalacePL_99_P.pak",
+      "sha256": "ecc74060cebb497f84f6813a28f4a411b0901d2fa20c09a95be86c0f8af2c79b",
+      "size": 5537765,
+      "kind": "pak"
+    },
+    "Mods/SpLocalContent/SpLocalContent.uplugin": {
+      "source": "SpLocalContent.uplugin",
+      "sha256": "0b2758b7e93d6639c480ba5b1984d3f93b959fc1efdeeb0c0774863b4619132e",
+      "size": 247,
+      "kind": "plugin"
+    }
+  },
+  "variants": [
+    {
+      "id": "full",
+      "label": "Pełna",
+      "description": "Cała gra po polsku. Czego jeszcze nie przetłumaczono, zostaje po angielsku.",
+      "files": {
+        "Mods/SpLocalContent/Content/Paks/WindowsClient/SilverPalacePL_99_P.pak": {
+          "source": "full/SilverPalacePL_99_P.pak",
+          "sha256": "ecc74060cebb497f84f6813a28f4a411b0901d2fa20c09a95be86c0f8af2c79b",
+          "size": 5537765,
+          "kind": "pak"
+        },
+        "Mods/SpLocalContent/SpLocalContent.uplugin": {
+          "source": "SpLocalContent.uplugin",
+          "sha256": "0b2758b7e93d6639c480ba5b1984d3f93b959fc1efdeeb0c0774863b4619132e",
+          "size": 247,
+          "kind": "plugin"
+        }
+      }
+    },
+    {
+      "id": "dialogs",
+      "label": "Tylko dialogi",
+      "description": "Po polsku fabuła: dialogi, zadania, śledztwa, listy, prasa, imiona i miejsca. Interfejs, przedmioty i umiejętności zostają po angielsku.",
+      "files": {
+        "Mods/SpLocalContent/Content/Paks/WindowsClient/SilverPalacePL_99_P.pak": {
+          "source": "dialogs/SilverPalacePL_99_P.pak",
+          "sha256": "2b5130e7326356d0638b8421ae0638656d9b89fc9c6bc51972a81ef27421c28a",
+          "size": 5389203,
+          "kind": "pak"
+        },
+        "Mods/SpLocalContent/SpLocalContent.uplugin": {
+          "source": "SpLocalContent.uplugin",
+          "sha256": "0b2758b7e93d6639c480ba5b1984d3f93b959fc1efdeeb0c0774863b4619132e",
+          "size": 247,
+          "kind": "plugin"
+        }
+      }
+    }
+  ]
+}
