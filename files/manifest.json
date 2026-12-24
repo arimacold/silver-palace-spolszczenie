@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.0.4a",
+  "version": "0.0.5a",
   "game_build": "1.0.1.21",
   "builds": [
     "1.0.1.21"
   ],
   "texts": "1.0.1.18",
   "slot": "en",
-  "notes": "",
+  "notes": "Dodano podpis na ekranie logowania.",
   "files": {
     "Mods/SpLocalContent/Content/Paks/WindowsClient/SilverPalacePL_99_P.pak": {
       "source": "full/SilverPalacePL_99_P.pak",
-      "sha256": "e90ffbcc9e784b8a7d86ae1c8cf6746593cf40613fc05e98f135a350f5966550",
-      "size": 5537952,
+      "sha256": "90591553328f95cc375fa5b78f40f4471a70a38f20f24c58cfe0e295749b755f",
+      "size": 5537978,
       "kind": "pak"
     },
     "Mods/SpLocalContent/SpLocalContent.uplugin": {
@@ -30,8 +30,8 @@
       "files": {
         "Mods/SpLocalContent/Content/Paks/WindowsClient/SilverPalacePL_99_P.pak": {
           "source": "full/SilverPalacePL_99_P.pak",
-          "sha256": "e90ffbcc9e784b8a7d86ae1c8cf6746593cf40613fc05e98f135a350f5966550",
-          "size": 5537952,
+          "sha256": "90591553328f95cc375fa5b78f40f4471a70a38f20f24c58cfe0e295749b755f",
+          "size": 5537978,
           "kind": "pak"
         },
         "Mods/SpLocalContent/SpLocalContent.uplugin": {
@@ -49,8 +49,8 @@
       "files": {
         "Mods/SpLocalContent/Content/Paks/WindowsClient/SilverPalacePL_99_P.pak": {
           "source": "dialogs/SilverPalacePL_99_P.pak",
-          "sha256": "42ed78ca55e7e4ec88e23bc4b5708b39e41571ced26924c7e058d98ea6dbf1b3",
-          "size": 5389422,
+          "sha256": "883441aa6948cc61d493aa06916227421217d17ca6abb311133c9bc6853a50de",
+          "size": 5389448,
           "kind": "pak"
         },
         "Mods/SpLocalContent/SpLocalContent.uplugin": {
