@@ -24,8 +24,8 @@ Po większej aktualizacji gry poczekaj na nową wersję spolszczenia i w razie p
 
 ## Aktualna wersja
 
-- spolszczenie: **0.0.2b**
-- dla gry: **1.0.1.16**
+- spolszczenie: **0.0.4a**
+- dla gry: **1.0.1.21**
 
 Tłumaczenie powstaje z pomocą AI i może zawierać błędy. Zgłoś je w zakładce *Issues*.
 Folder `files/` jest dla instalatora – nie trzeba z niego nic pobierać ręcznie.
