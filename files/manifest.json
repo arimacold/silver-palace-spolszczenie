@@ -1,18 +1,19 @@
 {
   "schema": 1,
-  "version": "0.0.5a",
+  "version": "0.0.6a",
   "game_build": "1.0.1.21",
   "builds": [
     "1.0.1.21"
   ],
   "texts": "1.0.1.18",
   "slot": "en",
-  "notes": "Dodano podpis na ekranie logowania.",
+  "notes": "- Ponad 3000 tekstów przetłumaczonych na nowo, brzmią teraz lepiej\n- Najwięcej zmian jest w poradnikach, śledztwach, wyposażeniu, listach i osiągnięciach",
+  "fingerprint": "12ed656333e09be6f6a014dbd610bdf7161ea13153c6900204568745db47698a",
   "files": {
     "Mods/SpLocalContent/Content/Paks/WindowsClient/SilverPalacePL_99_P.pak": {
       "source": "full/SilverPalacePL_99_P.pak",
-      "sha256": "90591553328f95cc375fa5b78f40f4471a70a38f20f24c58cfe0e295749b755f",
-      "size": 5537978,
+      "sha256": "d18b55c03ddb3ecc12b2089c2ec2fe470ed23e1e843d7963a5cf10c8603fc0da",
+      "size": 5545369,
       "kind": "pak"
     },
     "Mods/SpLocalContent/SpLocalContent.uplugin": {
@@ -30,8 +31,8 @@
       "files": {
         "Mods/SpLocalContent/Content/Paks/WindowsClient/SilverPalacePL_99_P.pak": {
           "source": "full/SilverPalacePL_99_P.pak",
-          "sha256": "90591553328f95cc375fa5b78f40f4471a70a38f20f24c58cfe0e295749b755f",
-          "size": 5537978,
+          "sha256": "d18b55c03ddb3ecc12b2089c2ec2fe470ed23e1e843d7963a5cf10c8603fc0da",
+          "size": 5545369,
           "kind": "pak"
         },
         "Mods/SpLocalContent/SpLocalContent.uplugin": {
@@ -49,8 +50,8 @@
       "files": {
         "Mods/SpLocalContent/Content/Paks/WindowsClient/SilverPalacePL_99_P.pak": {
           "source": "dialogs/SilverPalacePL_99_P.pak",
-          "sha256": "883441aa6948cc61d493aa06916227421217d17ca6abb311133c9bc6853a50de",
-          "size": 5389448,
+          "sha256": "6ddb837b8744f5992f1e6eb83894d620508092284a7049e852e5231ed8ea0f50",
+          "size": 5393681,
           "kind": "pak"
         },
         "Mods/SpLocalContent/SpLocalContent.uplugin": {
