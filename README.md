@@ -15,6 +15,11 @@ Nieoficjalne, fanowskie tłumaczenie gry **Silver Palace** na język polski. Aut
 Instalator dodaje do gry tylko dwa pliki w folderze `Mods\SpLocalContent` i nie zmienia żadnego pliku gry. Przycisk
 **Odinstaluj spolszczenie** usuwa je w całości.
 
+## Kod źródłowy
+
+Instalator jest open source (licencja MIT): folder [`instalator/`](https://github.com/arimacold/silver-palace-spolszczenie/tree/main/instalator). Każdy może sprawdzić,
+co program pobiera i zapisuje, albo zbudować go samodzielnie.
+
 ## Zanim zainstalujesz
 
 Silver Palace używa zabezpieczenia AntiCheatExpert, a modyfikowanie gry może łamać jej regulamin. Spolszczenie niczego nie
